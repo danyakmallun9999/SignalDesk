@@ -1,0 +1,21 @@
+{
+  "mode": "PAPER_ONLY",
+  "asset": "BTC",
+  "allowed_assets": ["BTC", "ETH", "SOL"],
+  "target_vol_ann": 0.10,
+  "max_position_pct": 0.20,
+  "daily_loss_stop_pct": 0.02,
+  "max_orders_per_hour": 10,
+  "allow_withdraw": false,
+  "min_signal_threshold": 0.25,
+  "cost_rt": 0.0010,
+  "holding_period_hours": 24,
+  "equity_index_start": 100.0,
+  "kill_switch": {
+    "max_drawdown_pct": 0.30,
+    "min_hit_rate_after_100_trades_pct": 51.4,
+    "note": "Calibrated from Rule 18 MC (median worst DD 28.6%) and 1d break-even 51.4% at c=0.10%."
+  },
+  "prompt_version": "v1_6a142e62",
+  "created_at_utc": "2026-12-20T15:55:21+00:00"
+}

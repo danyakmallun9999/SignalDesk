@@ -1,0 +1,81 @@
+{
+  "mode": "PAPER_ONLY",
+  "asset": "BTC",
+  "config_snapshot": {
+    "mode": "PAPER_ONLY",
+    "asset": "BTC",
+    "allowed_assets": [
+      "BTC",
+      "ETH",
+      "SOL"
+    ],
+    "target_vol_ann": 0.1,
+    "max_position_pct": 0.2,
+    "daily_loss_stop_pct": 0.02,
+    "max_orders_per_hour": 10,
+    "allow_withdraw": false,
+    "min_signal_threshold": 0.25,
+    "cost_rt": 0.001,
+    "holding_period_hours": 24,
+    "equity_index_start": 100.0,
+    "kill_switch": {
+      "max_drawdown_pct": 0.3,
+      "min_hit_rate_after_100_trades_pct": 51.4,
+      "note": "Calibrated from Rule 18 MC (median worst DD 28.6%) and 1d break-even 51.4% at c=0.10%."
+    },
+    "prompt_version": "v1_6a142e62",
+    "created_at_utc": "2026-12-20T15:55:21+00:00"
+  },
+  "equity_index": 100.0,
+  "peak_equity_index": 100.0,
+  "current_drawdown_pct": 0.0,
+  "total_trades_executed": 0,
+  "active_position_pct": 0.0,
+  "kill_switch_triggered": false,
+  "entries": [
+    {
+      "entry_num": 1,
+      "date_utc": "2026-12-20",
+      "timestamp_utc": "2026-12-20T15:55:51.197039+00:00",
+      "price_usd_measured": 46353,
+      "ann_vol_30d_pct_measured": 86.18,
+      "raw_vol_weight_pct": 11.6,
+      "clamped_weight_pct": 11.6,
+      "agg_signal_sum": 0.13,
+      "agg_signal_mean_btc": 0.0186,
+      "min_signal_threshold": 0.25,
+      "decision_status": "NO_ACTION",
+      "decision_reason": "WEAK_SIGNAL:0.0186",
+      "executed_weight_pct": 0.0,
+      "equity_index": 100.0,
+      "drawdown_pct": 0.0,
+      "masked_delta": 0.0,
+      "kill_switch_status": "OK"
+    },
+    {
+      "entry_num": 2,
+      "date_utc": "2026-12-20",
+      "timestamp_utc": "2026-12-20T16:02:23.195691+00:00",
+      "counts_as_new_daily_sample": false,
+      "price_usd_measured": 46332,
+      "price_diff_vs_prev_usd": -21,
+      "price_diff_vs_prev_pct": -0.045,
+      "ann_vol_30d_pct_measured": 86.33,
+      "vol_source": "fresh_coingecko_30d",
+      "raw_vol_weight_pct": 11.58,
+      "clamped_weight_pct": 11.58,
+      "fng_value": "13",
+      "fng_class": "Extreme Fear",
+      "new_btc_headlines_count": 2,
+      "agg_signal_sum": 0.13,
+      "agg_signal_mean_btc": 0.0186,
+      "min_signal_threshold": 0.25,
+      "decision_status": "NO_ACTION",
+      "decision_reason": "WEAK_SIGNAL:0.0186",
+      "executed_weight_pct": 0.0,
+      "equity_index": 100.0,
+      "drawdown_pct": 0.0,
+      "kill_switch_status": "OK"
+    }
+  ]
+}

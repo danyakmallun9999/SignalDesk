@@ -1,0 +1,394 @@
+{
+  "market": {
+    "fetched_at_utc": "2026-12-20T15:34:37.369379+00:00",
+    "coingecko": {
+      "price_usd": 46353,
+      "market_cap_usd": 932640999151,
+      "total_volume_usd": 17040751657,
+      "ath_usd": 126080,
+      "ath_date": "2025-10-06T10:57:42.000Z",
+      "ath_change_pct": -63.23487,
+      "price_change_24h_pct": -2.20236,
+      "price_change_7d_pct": -3.33262,
+      "price_change_30d_pct": -24.84762,
+      "price_change_1y_pct": -47.457,
+      "circulating_supply": 20124390.625
+    },
+    "fear_and_greed": [
+      {
+        "value": "13",
+        "value_classification": "Extreme Fear",
+        "timestamp": "1797724800",
+        "time_until_update": "30284"
+      },
+      {
+        "value": "12",
+        "value_classification": "Extreme Fear",
+        "timestamp": "1797638400"
+      },
+      {
+        "value": "10",
+        "value_classification": "Extreme Fear",
+        "timestamp": "1797552000"
+      },
+      {
+        "value": "8",
+        "value_classification": "Extreme Fear",
+        "timestamp": "1797465600"
+      },
+      {
+        "value": "6",
+        "value_classification": "Extreme Fear",
+        "timestamp": "1797379200"
+      },
+      {
+        "value": "5",
+        "value_classification": "Extreme Fear",
+        "timestamp": "1797292800"
+      },
+      {
+        "value": "6",
+        "value_classification": "Extreme Fear",
+        "timestamp": "1797206400"
+      }
+    ],
+    "stats_measured": {
+      "daily_points_count": 90,
+      "first_date": "2026-09-22",
+      "last_date": "2026-12-20",
+      "daily_vol_14d_pct": 3.81,
+      "daily_vol_30d_pct": 4.51,
+      "daily_vol_90d_pct": 3.01,
+      "ann_vol_30d_pct": 86.18,
+      "ann_vol_90d_pct": 57.53,
+      "hourly_step_hours_7d": 1.0,
+      "hourly_vol_7d_pct": 0.68,
+      "ann_vol_7d_pct": 63.85,
+      "high_30d_usd": 64446.0,
+      "low_30d_usd": 41034.0,
+      "high_90d_usd": 86596.74,
+      "low_90d_usd": 43042.39,
+      "max_dd_90d_close_pct": -50.3,
+      "sma7_usd": 45485.31,
+      "sma20_usd": 48538.64,
+      "sma50_usd": 60225.83,
+      "rsi14_daily": 59.32,
+      "vol_sizing_30d": {
+        "target_10pct": {
+          "raw_weight_pct": 11.6,
+          "clamped_weight_pct": 11.6
+        },
+        "target_15pct": {
+          "raw_weight_pct": 17.41,
+          "clamped_weight_pct": 17.41
+        },
+        "target_20pct": {
+          "raw_weight_pct": 23.21,
+          "clamped_weight_pct": 20.0
+        }
+      },
+      "breakeven_std": {
+        "W2%_L1%": {
+          "c_0.05%": 35.0,
+          "c_0.10%": 36.67,
+          "c_0.20%": 40.0
+        },
+        "W1%_L1%": {
+          "c_0.05%": 52.5,
+          "c_0.10%": 55.0,
+          "c_0.20%": 60.0
+        },
+        "W1%_L2%": {
+          "c_0.05%": 68.33,
+          "c_0.10%": 70.0,
+          "c_0.20%": 73.33
+        }
+      },
+      "horizon_cost_table_c010": {
+        "1 menit": {
+          "typical_move_pct": 0.095,
+          "cost_share_of_move_pct": 105.4,
+          "breakeven_p_pct": 102.7
+        },
+        "15 menit": {
+          "typical_move_pct": 0.367,
+          "cost_share_of_move_pct": 27.2,
+          "breakeven_p_pct": 63.6
+        },
+        "1 jam": {
+          "typical_move_pct": 0.735,
+          "cost_share_of_move_pct": 13.6,
+          "breakeven_p_pct": 56.8
+        },
+        "1 hari": {
+          "typical_move_pct": 3.599,
+          "cost_share_of_move_pct": 2.8,
+          "breakeven_p_pct": 51.4
+        }
+      },
+      "last_14_daily": [
+        {
+          "date": "2026-12-07",
+          "price": 46403.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 47418.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 47300.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 50425.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 46900.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 46947.0
+        },
+        {
+          "date": "2026-12-13",
+          "price": 47614.0
+        },
+        {
+          "date": "2026-12-14",
+          "price": 47577.0
+        },
+        {
+          "date": "2026-12-15",
+          "price": 45710.0
+        },
+        {
+          "date": "2026-12-16",
+          "price": 44252.0
+        },
+        {
+          "date": "2026-12-17",
+          "price": 43998.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 44774.0
+        },
+        {
+          "date": "2026-12-19",
+          "price": 45715.0
+        },
+        {
+          "date": "2026-12-20",
+          "price": 46371.0
+        }
+      ],
+      "last_30_daily_sample_min": {
+        "date": "2026-12-06",
+        "price": 43042.0
+      },
+      "last_30_daily_sample_max": {
+        "date": "2026-11-24",
+        "price": 61228.0
+      }
+    }
+  },
+  "news": {
+    "prompt_version": "v1_6a142e62",
+    "model_version": "SignalDesk/Gemini-Helium-High (manual-scoring-pass)",
+    "total_scored": 8,
+    "verified_count": 7,
+    "rejected_count": 1,
+    "agg_signal_sum": 0.13,
+    "agg_signal_mean_btc": 0.0186,
+    "baseline_10line_kw_sum": 0,
+    "rows": [
+      {
+        "id": "ed6f5c9dcfddd6d2",
+        "source": "cointelegraph",
+        "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+        "published_at_utc": "2026-12-20T11:53:00+00:00",
+        "scored_at_utc": "2026-12-20T15:36:14.480506+00:00",
+        "asset": "BTC",
+        "source_url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "prompt_version": "v1_6a142e62",
+        "model_version": "SignalDesk/Gemini-Helium-High (manual-scoring-pass)",
+        "score": 0,
+        "relevance": 0.0,
+        "novelty": 0.9,
+        "signal": null,
+        "quote": "Microsoft will advance its transition to hybrid cryptography to end-2027 from 2029.",
+        "quote_verified": false,
+        "masked_test": false,
+        "split_bucket": "paper_live",
+        "baseline_10line_kw": 0,
+        "note": "BTC tidak disebut di teks sumber (Rule 03 -> score 0)."
+      },
+      {
+        "id": "07428d3bc7965fb1",
+        "source": "coindesk",
+        "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+        "published_at_utc": "2026-12-19T12:39:00+00:00",
+        "scored_at_utc": "2026-12-20T15:36:14.480506+00:00",
+        "asset": "BTC",
+        "source_url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+        "prompt_version": "v1_6a142e62",
+        "model_version": "SignalDesk/Gemini-Helium-High (manual-scoring-pass)",
+        "score": 1,
+        "relevance": 0.95,
+        "novelty": 0.6,
+        "signal": 0.57,
+        "quote": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
+        "quote_verified": true,
+        "masked_test": false,
+        "split_bucket": "paper_live",
+        "baseline_10line_kw": 1,
+        "note": "Kenaikan dipicu short covering dengan OI turun (kualitas reli kurang kuat dibanding inflow baru)."
+      },
+      {
+        "id": "809c3f9b5fc01844",
+        "source": "coindesk",
+        "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+        "published_at_utc": "2026-12-19T13:00:00+00:00",
+        "scored_at_utc": "2026-12-20T15:36:14.480506+00:00",
+        "asset": "BTC",
+        "source_url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+        "prompt_version": "v1_6a142e62",
+        "model_version": "SignalDesk/Gemini-Helium-High (manual-scoring-pass)",
+        "score": -1,
+        "relevance": 0.75,
+        "novelty": 0.6,
+        "signal": -0.45,
+        "quote": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing.",
+        "quote_verified": true,
+        "masked_test": false,
+        "split_bucket": "paper_live",
+        "baseline_10line_kw": -1,
+        "note": "Sorotan backing stablecoin utama saat harga aset turun; risiko likuiditas/sentimen."
+      },
+      {
+        "id": "62d4d4de64f3f259",
+        "source": "cointelegraph",
+        "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+        "published_at_utc": "2026-12-18T21:09:22+00:00",
+        "scored_at_utc": "2026-12-20T15:36:14.480506+00:00",
+        "asset": "BTC",
+        "source_url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "prompt_version": "v1_6a142e62",
+        "model_version": "SignalDesk/Gemini-Helium-High (manual-scoring-pass)",
+        "score": -1,
+        "relevance": 0.75,
+        "novelty": 0.4,
+        "signal": -0.3,
+        "quote": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+        "quote_verified": true,
+        "masked_test": false,
+        "split_bucket": "paper_live",
+        "baseline_10line_kw": 0,
+        "note": "Potensi kenaikan biaya listrik miner di Texas (tekanan margin/hashrate)."
+      },
+      {
+        "id": "172dc26057cd27fb",
+        "source": "decrypt",
+        "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+        "published_at_utc": "2026-12-18T17:08:44+00:00",
+        "scored_at_utc": "2026-12-20T15:36:14.480506+00:00",
+        "asset": "BTC",
+        "source_url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+        "prompt_version": "v1_6a142e62",
+        "model_version": "SignalDesk/Gemini-Helium-High (manual-scoring-pass)",
+        "score": 0,
+        "relevance": 0.85,
+        "novelty": 0.35,
+        "signal": 0.0,
+        "quote": "The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+        "quote_verified": true,
+        "masked_test": false,
+        "split_bucket": "paper_live",
+        "baseline_10line_kw": 0,
+        "note": "Transfer koin tua berpotensi cemas, tapi teks menegaskan belum ada bukti dijual -> netral."
+      },
+      {
+        "id": "f4bfd8e01da9e0d1",
+        "source": "decrypt",
+        "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+        "published_at_utc": "2026-12-18T12:55:58+00:00",
+        "scored_at_utc": "2026-12-20T15:36:14.480506+00:00",
+        "asset": "BTC",
+        "source_url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+        "prompt_version": "v1_6a142e62",
+        "model_version": "SignalDesk/Gemini-Helium-High (manual-scoring-pass)",
+        "score": 1,
+        "relevance": 0.95,
+        "novelty": 0.3,
+        "signal": 0.285,
+        "quote": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+        "quote_verified": true,
+        "masked_test": false,
+        "split_bucket": "paper_live",
+        "baseline_10line_kw": 0,
+        "note": "Tekanan jual rugi mereda dan ada minat beli di bawah low terakhir (data 18 Des, novelty turun)."
+      },
+      {
+        "id": "f4901e0183b4ce99",
+        "source": "decrypt",
+        "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+        "published_at_utc": "2026-12-18T11:40:30+00:00",
+        "scored_at_utc": "2026-12-20T15:36:14.480506+00:00",
+        "asset": "BTC",
+        "source_url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+        "prompt_version": "v1_6a142e62",
+        "model_version": "SignalDesk/Gemini-Helium-High (manual-scoring-pass)",
+        "score": 1,
+        "relevance": 0.9,
+        "novelty": 0.25,
+        "signal": 0.225,
+        "quote": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+        "quote_verified": true,
+        "masked_test": false,
+        "split_bucket": "paper_live",
+        "baseline_10line_kw": 1,
+        "note": "Perbaikan rancangan mitigasi risiko kriptografi kuantum; dampak jangka panjang, bukan katalis harian."
+      },
+      {
+        "id": "4e207706ff6c1d9d",
+        "source": "coindesk",
+        "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+        "published_at_utc": "2026-12-18T07:52:10+00:00",
+        "scored_at_utc": "2026-12-20T15:36:14.480506+00:00",
+        "asset": "BTC",
+        "source_url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+        "prompt_version": "v1_6a142e62",
+        "model_version": "SignalDesk/Gemini-Helium-High (manual-scoring-pass)",
+        "score": -1,
+        "relevance": 0.8,
+        "novelty": 0.25,
+        "signal": -0.2,
+        "quote": "Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
+        "quote_verified": true,
+        "masked_test": false,
+        "split_bucket": "paper_live",
+        "baseline_10line_kw": -1,
+        "note": "Pengetatan moneter global (BoJ) jadi tekanan makro untuk aset berisiko termasuk BTC."
+      }
+    ]
+  },
+  "monte_carlo": {
+    "label": "simulated",
+    "assumptions": {
+      "p_hit_rate": 0.55,
+      "win_gross": 0.025,
+      "loss_gross": 0.025,
+      "cost_rt": 0.001,
+      "n_trades": 250,
+      "n_runs": 5000
+    },
+    "median_return_pct": 31.3,
+    "p05_unlucky_return_pct": -31.5,
+    "p95_lucky_return_pct": 164.6,
+    "losing_runs_pct": 22.3,
+    "median_max_dd_pct": 28.6,
+    "p95_worst_dd_pct": 49.3
+  }
+}
